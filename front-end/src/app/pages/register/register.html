@@ -1,0 +1,45 @@
+<app-register-component
+    title="Crie sua conta"
+    primaryBtnText="Criar conta"
+    secondaryBtnText="Entrar"
+    (submit)="submit()"
+    (navigate)="navigate()"
+    [disablePrimaryBtn]="!signupForm.valid"
+>
+<form [formGroup]="signupForm">
+    <app-primary-input
+        formControlName="name"
+        inputName="name"
+        type="text"
+        label="Seu nome"
+        placeholder="João da Silva"
+    >
+    </app-primary-input>
+
+    <app-primary-input
+        formControlName="email"
+        inputName="email"
+        type="email"
+        label="Email"
+        placeholder="joaodasilva@email.com"
+    >
+    </app-primary-input>
+    
+    <app-primary-input
+        formControlName="password"
+        inputName="password"
+        type="password"
+        label="Sua senha"
+    >
+    </app-primary-input>
+
+    <app-primary-input
+        formControlName="endereco"
+        inputName="endereco"
+        type="text"
+        label="Digite seu endereco"
+        placeholder="Rua, N° - Bairro, Cidade - UF"
+    >
+    </app-primary-input>
+</form>
+</app-register-component>
